@@ -35,7 +35,9 @@ I enjoy building practical ML/AI applications and turning what I learn into real
 - Data Preprocessing
 - Feature Engineering
 - Model Evaluation
-
+- Natural Language Processing (NLP)
+- Deep Learning
+- Computer Vision
 
 ### Libraries & Frameworks
 - Pandas
@@ -46,6 +48,8 @@ I enjoy building practical ML/AI applications and turning what I learn into real
 - Flask
 - Streamlit
 - FastAPI
+- YOLOv8
+- OR-Tools
 
 ### Databases & Tools
 - PostgreSQL
@@ -91,7 +95,42 @@ A hybrid AI-powered resume screening system combining an offline ANN model with 
 
 ---
 
-### 💬 Java Code Commenter
+### 💬 Customer Feedback Analyzer
+
+An NLP-powered application that analyzes Google Play Store customer reviews to extract meaningful insights and understand user sentiment.
+
+- Collects and analyzes Google Play Store reviews
+- Performs sentiment classification using a pre-trained BERT model
+- Identifies customer feedback patterns and discussion topics
+- Uses topic modeling techniques such as LDA and NMF
+- Provides interactive visualizations and sentiment analytics
+- Includes a Streamlit dashboard with a Flask API backend
+
+**Tech:** Python · NLP · BERT · Hugging Face Transformers · TextBlob · Scikit-learn · NLTK · Pandas · NumPy · Flask · Streamlit · Plotly
+
+🔗 [GitHub Repository](https://github.com/akshaytp8/customer-feedback-analyzer)
+
+---
+
+### ♻️ CleanWave — AI-Powered Smart Waste Management System
+
+An intelligent waste management platform designed to improve waste collection, monitoring, classification, and resource optimization using AI and Machine Learning.
+
+- **Waste Classification:** Uses YOLOv8 for image-based waste classification.
+- **Waste Forecasting:** Provides predictive insights into waste generation.
+- **Route Optimization:** Uses OR-Tools to optimize waste collection routes.
+- **Bin Monitoring:** Provides a dashboard for monitoring waste bin status.
+- **AI Assistant:** Integrates an AI-powered chat interface.
+- **Waste Map:** Visualizes waste management locations.
+- **Citizens & Rewards:** Includes citizen engagement and reward features.
+- **Driver View:** Provides a dedicated interface for collection operations.
+- **Circular Economy:** Supports waste management insights and recycling awareness.
+
+**Tech:** Python · FastAPI · Streamlit · PostgreSQL (Neon) · YOLOv8 · OR-Tools · Machine Learning · LLM Integration
+
+---
+
+### 💻 Java Code Commenter
 
 An AI-powered tool for generating meaningful comments for Java source code.
 
