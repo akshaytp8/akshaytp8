@@ -180,7 +180,7 @@ I'm continuously learning and building projects to strengthen my understanding o
 
 💻 **GitHub:** [github.com/akshaytp8](https://github.com/akshaytp8)
 
-🌐 **Portfolio:** *Coming soon*
+🌐 **Portfolio:** https://akshay-portfolio-eight-henna.vercel.app
 
 ---
 
