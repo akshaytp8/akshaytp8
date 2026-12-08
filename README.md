@@ -124,7 +124,7 @@ An NLP-powered application that analyzes Google Play Store reviews to extract cu
 
 🔗 **[GitHub Repository](https://github.com/akshaytp8/customer-feedback-analyzer)**
 
-### ♻️ CleanWave — AI-Powered Smart Waste Management System
+### ♻️ CleanWave — AI-Powered Smart Waste Management System(https://github.com/akshaytp8/cleanwave)
 
 An intelligent waste management platform designed to support waste classification, forecasting, route optimization, and monitoring.
 
