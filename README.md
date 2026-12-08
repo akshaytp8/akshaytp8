@@ -1,138 +1,143 @@
 # Hi, I'm Akshay T P 👋
 
-### Machine Learning | Python Developer | MCA Graduate
+### Python Developer | AI/ML Enthusiast | MCA Graduate
 
-I'm an MCA graduate focused on **Machine Learning, Artificial Intelligence, and Python development**.
+I'm an MCA graduate (2026) passionate about **Python development, backend engineering, Machine Learning, and Artificial Intelligence**.
 
-I enjoy building practical ML/AI applications and turning what I learn into real projects. I'm currently looking for **Machine Learning / AI internships and entry-level opportunities** where I can learn, contribute, and grow.
+I enjoy building practical applications, developing backend systems, working with databases, and deploying projects that solve real-world problems. My experience includes Python-based web applications, REST APIs, ML models, and a multi-portal ERP system that is deployed live.
+
+I'm currently exploring **Python Developer, Backend Developer, and AI/ML entry-level opportunities** where I can contribute, learn, and grow.
 
 ---
 
-## 🧠 About Me
+## 🧑‍💻 About Me
 
-- 🎓 MCA Graduate — University of Calicut, 2026
-- 🤖 Focused on Machine Learning & AI
-- 🐍 Primary programming language: Python
-- 🧪 Interested in supervised learning, unsupervised learning & neural networks
-- 🚀 Building practical ML and AI applications
-- 📚 Currently strengthening my Machine Learning & Deep Learning knowledge
-- 💼 Open to ML/AI internships and entry-level opportunities
+- 🎓 Master of Computer Applications (MCA), University of Calicut — 2026
+- 🐍 Focused on Python development and backend engineering
+- ⚙️ Experience building REST APIs with FastAPI and Flask
+- 🗄️ Hands-on experience with PostgreSQL, SQLite, and MySQL
+- 🤖 Interested in Machine Learning, Deep Learning, and practical AI applications
+- 🚀 Built and deployed real-world projects, including a multi-portal ERP platform
+- 🤝 Open to Python, Backend, and AI/ML entry-level opportunities
 
 ---
 
 ## 🛠️ Technical Skills
 
-### Programming
+### Programming Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-### Machine Learning
-- Supervised Learning
-- Unsupervised Learning
-- Classification
-- Regression
-- Clustering
-- Data Preprocessing
-- Feature Engineering
+### Backend Development
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![REST API](https://img.shields.io/badge/REST%20API-02569B?style=for-the-badge)
+
+- API development and integration
+- Backend application development
+- Database design and integration
+- Authentication and role-based access workflows
+
+### Machine Learning & Data Science
+- Supervised and Unsupervised Learning
+- Classification and Regression
+- Data Preprocessing and Feature Engineering
+- Exploratory Data Analysis (EDA)
 - Model Evaluation
 - Natural Language Processing (NLP)
-- Deep Learning
-- Computer Vision
+- Neural Networks and Deep Learning
 
 ### Libraries & Frameworks
-- Pandas
-- NumPy
-- Scikit-learn
-- TensorFlow
-- Keras
-- Flask
+- Pandas · NumPy · Scikit-learn
+- TensorFlow · Keras
 - Streamlit
-- FastAPI
+- Hugging Face Transformers
 - YOLOv8
 - OR-Tools
 
-### Databases & Tools
-- PostgreSQL
-- SQLite
-- MySQL
-- Git
-- GitHub
-- Jupyter Notebook
-- VS Code
-- PythonAnywhere
+### Databases, DevOps & Tools
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+- PostgreSQL · SQLite · MySQL
+- Docker · Docker Compose
+- Git · GitHub
+- Jupyter Notebook · VS Code
+- Render · PythonAnywhere
 
 ---
 
 ## 🚀 Featured Projects
 
-### ⚽ [FootVision — Live Football Match Prediction](https://github.com/akshaytp8/FootVision)
+### 🏢 [KMCT ERP — Multi-Portal Enterprise Resource Planning System](https://github.com/akshaytp8/KMCT-ERP)
 
-A live football match prediction web application built using Machine Learning.
+A comprehensive ERP platform developed to manage academic and administrative workflows across multiple institutions.
 
-- Predicts football match outcomes using historical match data and team form
-- Uses Logistic Regression
-- Built with Flask
-- Deployed on PythonAnywhere
-- Includes a live prediction platform and leaderboard
+- Built a multi-portal system with dedicated access for Super Admin, Finance, HR, Institution Admin, Faculty, HOD, Principal, and Students.
+- Developed the backend using Python and FastAPI.
+- Integrated PostgreSQL for persistent data storage.
+- Implemented role-based access and institution-specific workflows.
+- Developed modules covering academic administration, finance, HR, attendance, and student-related operations.
+- Containerized the application using Docker and Docker Compose.
+- Deployed the application online.
 
-**Tech:** Python · Flask · Pandas · NumPy · Scikit-learn · SQLite
+**Tech:** Python · FastAPI · PostgreSQL · React · Docker · Docker Compose · REST APIs
 
-🌐 [Live Demo](https://footvision.pythonanywhere.com/)
+🌐 **[Live Demo](https://kmct-erp-1.onrender.com)** | 💻 **[GitHub Repository](https://github.com/akshaytp8/KMCT-ERP)**
 
----
+### ⚽ [FootVision — Football Match Outcome Prediction](https://github.com/akshaytp8/FootVision)
+
+A Machine Learning-powered web application that predicts football match outcomes using historical match data and team performance.
+
+- Built a prediction model using Logistic Regression.
+- Developed the web application using Flask.
+- Includes a live prediction platform and leaderboard.
+- Deployed on PythonAnywhere.
+
+**Tech:** Python · Flask · Pandas · NumPy · Scikit-learn · SQL
+
+🌐 **[Live Demo](https://footvision.pythonanywhere.com/)**
 
 ### 🤖 [Intelligent Resume Screening System](https://github.com/akshaytp8/Resume-Screening-System)
 
-A hybrid AI-powered resume screening system combining an offline ANN model with online AI analysis.
+A hybrid AI-powered resume screening application combining an Artificial Neural Network with AI-based resume analysis.
 
-- Uses a TensorFlow/Keras ANN for resume scoring
-- Uses Gemini API for resume-to-job matching
-- Provides skill-gap insights
-- Supports resume PDF analysis
-- Achieved **R² = 0.949** on the test dataset
+- Uses a TensorFlow/Keras ANN for resume scoring.
+- Integrates the Gemini API for resume-to-job matching.
+- Provides skill-gap insights and resume PDF analysis.
+- Achieved **R² = 0.949** on the test dataset.
 
 **Tech:** Python · TensorFlow · Keras · Streamlit · Gemini API · Pandas · NumPy · Scikit-learn · SQLite
 
----
-
 ### 💬 Customer Feedback Analyzer
 
-An NLP-powered application that analyzes Google Play Store customer reviews to extract meaningful insights and understand user sentiment.
+An NLP-powered application that analyzes Google Play Store reviews to extract customer sentiment and topics.
 
-- Collects and analyzes Google Play Store reviews
-- Performs sentiment classification using a pre-trained BERT model
-- Identifies customer feedback patterns and discussion topics
-- Uses topic modeling techniques such as LDA and NMF
-- Provides interactive visualizations and sentiment analytics
-- Includes a Streamlit dashboard with a Flask API backend
+- Performs sentiment classification using a pre-trained BERT model.
+- Uses topic modeling techniques such as LDA and NMF.
+- Provides interactive sentiment analytics and visualizations.
+- Includes a Streamlit dashboard and Flask API backend.
 
-**Tech:** Python · NLP · BERT · Hugging Face Transformers · TextBlob · Scikit-learn · NLTK · Pandas · NumPy · Flask · Streamlit · Plotly
+**Tech:** Python · NLP · BERT · Hugging Face Transformers · NLTK · Scikit-learn · Flask · Streamlit · Plotly
 
-🔗 [GitHub Repository](https://github.com/akshaytp8/customer-feedback-analyzer)
-
----
+🔗 **[GitHub Repository](https://github.com/akshaytp8/customer-feedback-analyzer)**
 
 ### ♻️ CleanWave — AI-Powered Smart Waste Management System
 
-An intelligent waste management platform designed to improve waste collection, monitoring, classification, and resource optimization using AI and Machine Learning.
+An intelligent waste management platform designed to support waste classification, forecasting, route optimization, and monitoring.
 
-- **Waste Classification:** Uses YOLOv8 for image-based waste classification.
-- **Waste Forecasting:** Provides predictive insights into waste generation.
-- **Route Optimization:** Uses OR-Tools to optimize waste collection routes.
-- **Bin Monitoring:** Provides a dashboard for monitoring waste bin status.
-- **AI Assistant:** Integrates an AI-powered chat interface.
-- **Waste Map:** Visualizes waste management locations.
-- **Citizens & Rewards:** Includes citizen engagement and reward features.
-- **Driver View:** Provides a dedicated interface for collection operations.
-- **Circular Economy:** Supports waste management insights and recycling awareness.
+- Uses YOLOv8 for image-based waste classification.
+- Applies predictive techniques to waste generation.
+- Uses OR-Tools for waste collection route optimization.
+- Includes dashboards, bin monitoring, an AI assistant, and citizen engagement features.
 
-**Tech:** Python · FastAPI · Streamlit · PostgreSQL (Neon) · YOLOv8 · OR-Tools · Machine Learning · LLM Integration
-
----
+**Tech:** Python · FastAPI · Streamlit · PostgreSQL · YOLOv8 · OR-Tools · Machine Learning
 
 ### 💻 Java Code Commenter
 
-An AI-powered tool for generating meaningful comments for Java source code.
+An AI-powered tool that generates meaningful comments for Java source code.
 
 **Tech:** Python · Streamlit · AI API
 
@@ -164,11 +169,12 @@ CGPA: **5.5**
 
 ---
 
-## 🌱 My Journey
+## 🌱 Currently Growing
 
-**MCA → Machine Learning Foundations → Advanced ML → Practical Projects → ML/AI Career**
-
-I'm continuously learning and building projects to strengthen my understanding of Machine Learning, Neural Networks and AI.
+- Strengthening Python and backend development skills
+- Building practical applications with FastAPI and PostgreSQL
+- Improving my knowledge of Machine Learning and Deep Learning
+- Exploring deployment, containerization, and real-world software development
 
 ---
 
@@ -180,7 +186,7 @@ I'm continuously learning and building projects to strengthen my understanding o
 
 💻 **GitHub:** [github.com/akshaytp8](https://github.com/akshaytp8)
 
-🌐 **Portfolio:** https://akshay-portfolio-eight-henna.vercel.app
+🌐 **Portfolio:** [akshay-portfolio-eight-henna.vercel.app](https://akshay-portfolio-eight-henna.vercel.app)
 
 ---
 
