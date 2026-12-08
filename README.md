@@ -1,6 +1,6 @@
 # Hi, I'm Akshay T P 👋
 
-### Python Developer | AI/ML Enthusiast | MCA Graduate
+### AI/ML Enthusiast | Python Developer | MCA Graduate
 
 I'm an MCA graduate (2026) passionate about **Python development, backend engineering, Machine Learning, and Artificial Intelligence**.
 
@@ -111,7 +111,7 @@ A hybrid AI-powered resume screening application combining an Artificial Neural 
 
 **Tech:** Python · TensorFlow · Keras · Streamlit · Gemini API · Pandas · NumPy · Scikit-learn · SQLite
 
-### 💬 Customer Feedback Analyzer
+### 💬 [Customer Feedback Analyzer](https://github.com/akshaytp8/customer-feedback-analyzer)
 
 An NLP-powered application that analyzes Google Play Store reviews to extract customer sentiment and topics.
 
@@ -122,9 +122,7 @@ An NLP-powered application that analyzes Google Play Store reviews to extract cu
 
 **Tech:** Python · NLP · BERT · Hugging Face Transformers · NLTK · Scikit-learn · Flask · Streamlit · Plotly
 
-🔗 **[GitHub Repository](https://github.com/akshaytp8/customer-feedback-analyzer)**
-
-### ♻️ CleanWave — AI-Powered Smart Waste Management System(https://github.com/akshaytp8/cleanwave)
+### ♻️ [CleanWave — AI-Powered Smart Waste Management System](https://github.com/akshaytp8/cleanwave)
 
 An intelligent waste management platform designed to support waste classification, forecasting, route optimization, and monitoring.
 
